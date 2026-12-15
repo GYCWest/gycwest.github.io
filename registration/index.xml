@@ -1,30 +1,31 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Register for GYC West on GYC West</title>
-    <link>https://gycwest.com/registration/</link>
-    <description>Recent content in Register for GYC West on GYC West</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    <lastBuildDate>Fri, 18 Apr 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://gycwest.com/registration/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Volunteering</title>
-      <link>https://gycwest.com/registration/volunteer/</link>
-      <pubDate>Sun, 09 Jun 2019 00:00:00 +0000</pubDate>
-      
-      <guid>https://gycwest.com/registration/volunteer/</guid>
-      <description>body  section:first-of-type::before { background-image: none; } iframe { width: 100%; height: 800px; }   
- -- Loading...   </description>
-    </item>
-    
-    <item>
-      <title>Registration Complete</title>
-      <link>https://gycwest.com/registration/complete/</link>
-      <pubDate>Sun, 07 May 2017 00:00:00 +0000</pubDate>
-      
-      <guid>https://gycwest.com/registration/complete/</guid>
-      <description>body  section:first-of-type::before { background-image: none; }   Thank you for registering!  </description>
-    </item>
-    
-  </channel>
+	<channel>
+		<title>Register for GYC West on GYC West</title>
+		<link>https://gycwest.com/registration/</link>
+		<description>Recent content in Register for GYC West on GYC West</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 09 Jun 2019 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://gycwest.com/registration/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Volunteering</title>
+				<link>https://gycwest.com/registration/volunteer/</link>
+				<pubDate>Sun, 09 Jun 2019 00:00:00 +0000</pubDate>
+				<guid>https://gycwest.com/registration/volunteer/</guid>
+				<description>&lt;style type=&#34;text/css&#34;&gt;&#xA;&#x9;body &gt; section:first-of-type::before {&#xA;&#x9;&#x9;background-image: none;&#xA;&#x9;}&#xA;&#xA;&#x9;iframe {&#xA;&#x9;&#x9;width: 100%;&#xA;&#x9;&#x9;height: 800px;&#xA;&#x9;}&#xA;&lt;/style&gt;&#xA;&lt;section&gt;&#xA;&#x9;&lt;!--&#xA;&#x9;&lt;div&gt;&#xA;&#x9;&#x9;&lt;p&gt;&lt;/p&gt;&#xA;&#x9;&lt;/div&gt;&#xA;&#x9;--&gt;&#xA;&#x9;&lt;div style=&#34;clear: both; position: relative;&#34;&gt;&#xA;&#x9;&#x9;&lt;iframe src=&#34;https://docs.google.com/forms/d/e/1FAIpQLScbcOEW5BHqkCumcWaIRrJGP8gE37VD_uxaJbFLzH9zsfsWQg/viewform?embedded=true&#34; frameborder=&#34;0&#34; marginheight=&#34;0&#34; marginwidth=&#34;0&#34; scrolling=&#34;yes&#34;&gt;Loading...&lt;/iframe&gt;&#xA;&#x9;&lt;/div&gt;&#xA;&lt;/section&gt;</description>
+			</item>
+			<item>
+				<title>Registration Complete</title>
+				<link>https://gycwest.com/registration/complete/</link>
+				<pubDate>Sun, 07 May 2017 00:00:00 +0000</pubDate>
+				<guid>https://gycwest.com/registration/complete/</guid>
+				<description>&lt;style type=&#34;text/css&#34;&gt;&#xA;&#x9;body &gt; section:first-of-type::before {&#xA;&#x9;&#x9;background-image: none;&#xA;&#x9;}&#xA;&lt;/style&gt;&#xA;&lt;section&gt;&#xA;&#x9;&lt;h1&gt;Thank you for registering!&lt;/h1&gt;&#xA;&lt;/section&gt;</description>
+			</item>
+	</channel>
 </rss>

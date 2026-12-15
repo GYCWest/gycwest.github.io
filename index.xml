@@ -1,77 +1,66 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Unshaken, 2025 on GYC West</title>
-    <link>https://gycwest.com/</link>
-    <description>Recent content in Unshaken, 2025 on GYC West</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    <lastBuildDate>Thu, 26 Jun 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://gycwest.com/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Handout downloads for GYC West 2025</title>
-      <link>https://gycwest.com/handouts/</link>
-      <pubDate>Wed, 14 May 2025 00:00:00 +0000</pubDate>
-      
-      <guid>https://gycwest.com/handouts/</guid>
-      <description>  Printable documents  2025 bulletin insert - designed to print in full color on 8.5x11 inch paper. 2024 poster - designed to print in full color on 11x17 inch paper. --   </description>
-    </item>
-    
-    <item>
-      <title>Archives</title>
-      <link>https://gycwest.com/archives/</link>
-      <pubDate>Fri, 18 Apr 2025 00:00:00 +0000</pubDate>
-      
-      <guid>https://gycwest.com/archives/</guid>
-      <description>2024 - Turning Hearts GYC West Yearly Main Event  Each year GYC West hosts a young adult retreat to gain strength in the faith, network safely with like-minded believers, and seek a closer communion with our Father. For 2024 the theme is &#34;Turning Hearts.&#34;
-Speakers:  Jeff Walper RJ Gamboa Gabriel Arruda Calvin Gardner  Location: Sierra Pines Camp, CA.
-Text: &#34;He will also go before Him in the spirit and power of Elijah, &#39;to turn the hearts of the fathers to the children,&#39; and the disobedient to the wisdom of the just, to make ready a people prepared for the Lord.</description>
-    </item>
-    
-    <item>
-      <title>Meet GYC West</title>
-      <link>https://gycwest.com/about/</link>
-      <pubDate>Fri, 18 Apr 2025 00:00:00 +0000</pubDate>
-      
-      <guid>https://gycwest.com/about/</guid>
-      <description>#inspiration_box { background-image: url(&#34;/img/texture-2136831.jpg&#34;); background-position: center; background-size: cover; background-repeat: no-repeat; }   Mission Statement GYC West exists to motivate and empower Seventh-day Adventist youth and young adults to fulfill their role in God’s plan for these last days. Through training in evangelism, leadership, and discipleship, we provide tools for a life of impactful service. Our retreats rejuvenate mind, body, and spirit, encouraging deeper connections with God and His creation.</description>
-    </item>
-    
-    <item>
-      <title>Volunteering</title>
-      <link>https://gycwest.com/registration/volunteer/</link>
-      <pubDate>Sun, 09 Jun 2019 00:00:00 +0000</pubDate>
-      
-      <guid>https://gycwest.com/registration/volunteer/</guid>
-      <description>body  section:first-of-type::before { background-image: none; } iframe { width: 100%; height: 800px; }   
- -- Loading...   </description>
-    </item>
-    
-    <item>
-      <title>Registration Complete</title>
-      <link>https://gycwest.com/registration/complete/</link>
-      <pubDate>Sun, 07 May 2017 00:00:00 +0000</pubDate>
-      
-      <guid>https://gycwest.com/registration/complete/</guid>
-      <description>body  section:first-of-type::before { background-image: none; }   Thank you for registering!  </description>
-    </item>
-    
-    <item>
-      <title>Donating</title>
-      <link>https://gycwest.com/donate/</link>
-      <pubDate>Fri, 31 Mar 2017 00:00:00 +0000</pubDate>
-      
-      <guid>https://gycwest.com/donate/</guid>
-      <description>#inspiration_box { background-image: url(&#34;/img/texture-2136831.jpg&#34;); background-position: center; background-size: cover; background-repeat: no-repeat; }   An Explanation GYC West seeks to provide an annual conference featuring high quality messages for young people living in the western portion of our country. We believe in the power of convocation and that when two or more are gathered together in the name of Jesus, He is there in the midst of us. We know the Lord will bless as we seek the unity that Christ wants for His church as exemplified in the Gospel of John chapter 17.</description>
-    </item>
-    
-    <item>
-      <title>Meet GYC West</title>
-      <link>https://gycwest.com/2016/idcrisis/</link>
-      <pubDate>Thu, 31 Mar 2016 00:00:00 +0000</pubDate>
-      
-      <guid>https://gycwest.com/2016/idcrisis/</guid>
-      <description>.written_by { text-align: right; font-style: italic; }   The Modern Day Identity Crisis Who are we? Where do we come from? What does it mean to be a Seventh-day Adventist? These are questions that too many times go unanswered. Many of us young people are leaving the church because we don’t understand at its core what it means to be a Seventh-day Adventist. We want to be part of something that is more than just a list of beliefs.</description>
-    </item>
-    
-  </channel>
+	<channel>
+		<title>Home on GYC West</title>
+		<link>https://gycwest.com/</link>
+		<description>Recent content in Home on GYC West</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 11 Nov 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://gycwest.com/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Archives</title>
+				<link>https://gycwest.com/archives/</link>
+				<pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>https://gycwest.com/archives/</guid>
+				<description>&lt;style type=&#34;text/css&#34;&gt;&#xA;&lt;/style&gt;&#xA;&lt;section&gt;&#xA;&#x9;&lt;h1&gt;2025 - Unshaken&lt;/h1&gt;&#xA;&#x9;&lt;h2&gt;GYC West Yearly Main Event&lt;/h2&gt;&#xA;&#x9;&lt;article&gt;&#xA;&#x9;&#x9;&lt;p&gt;Each year GYC West hosts a young adult retreat to gain strength in the faith, network safely with like-minded believers, and seek a closer communion with our Father.&#xA;&#x9;&#x9;&#x9;For 2025 the theme was &#34;Unshaken.&#34;&lt;/p&gt;&#xA;&#x9;&#x9;&lt;p&gt;Speakers:&#xA;&#x9;&#x9;&#x9;&lt;ul&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&lt;li&gt;Shay Capolupo&lt;/li&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&lt;li&gt;Gleny Cherian&lt;/li&gt;&#xA;&#x9;&#x9;&#x9;&lt;/ul&gt;&#xA;&#x9;&#x9;&lt;/p&gt;&#xA;&#x9;&#x9;&lt;p&gt;&lt;b&gt;Location:&lt;/b&gt; Cookson Ranch, CA.&lt;/p&gt;&#xA;&#x9;&#x9;&lt;p&gt;&lt;b&gt;Text:&lt;/b&gt; &#34;Cast your burden upon the Lord and He will sustain you; He will never allow the righteous to be shaken.&#34; — Psalm 55:22 NASB&lt;/p&gt;&#xA;&#x9;&lt;/article&gt;&#xA;&#x9;&lt;article&gt;&#xA;&#x9;&#x9;&lt;h2&gt;Media&lt;/h2&gt;&#xA;&#x9;&#x9;&lt;ul&gt;&#xA;&#x9;&#x9;&#x9;&lt;!-- &lt;li&gt;&lt;a href=&#34;https://www.youtube.com/playlist?list=PLqVg8iJjuJ4cHvPoTj8M9tBofp67fITa_&#34;&gt;Video Recordings of Breakout Sessions and Plenaries&lt;/a&gt;&lt;/li&gt; --&gt;&#xA;&#x9;&#x9;&#x9;&lt;li&gt;&lt;a href=&#34;https://gycwest.com/download/2025/Unshaken.pdf&#34;&gt;2025 Bulletin Insert&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&#x9;&#x9;&lt;li&gt;Check back later for recordings of the 2025 conference&#39;s Breakout Sessions and Plenaries.&lt;/li&gt;&#xA;&#x9;&#x9;&lt;/ul&gt;&#xA;&#x9;&lt;/article&gt;&#xA;&lt;/section&gt;</description>
+			</item>
+			<item>
+				<title>Handout downloads for GYC West 2027</title>
+				<link>https://gycwest.com/handouts/</link>
+				<pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>https://gycwest.com/handouts/</guid>
+				<description>&lt;style type=&#34;text/css&#34;&gt;&#xA;&#x9;&#xA;&lt;/style&gt;&#xA;&lt;section&gt;&#xA;&#x9;&lt;h1&gt;Printable documents&lt;/h1&gt;&#xA;&#x9;&lt;ul&gt;&#xA;&#x9;&#x9;&lt;li&gt;&lt;a href=&#34;https://gycwest.com/download/2025/Unshaken.pdf&#34;&gt;2025 bulletin insert&lt;/a&gt; - designed to print in full color on 8.5x11 inch paper.&lt;/li&gt;&#xA;&#x9;&#x9;&lt;!-- &lt;li&gt;&lt;a href=&#34;https://gycwest.com/download/2024/GYCWEST_2024-11x17.png&#34;&gt;2024 poster&lt;/a&gt; - designed to print in full color on 11x17 inch paper.&lt;/li&gt; --&gt;&#xA;&#x9;&lt;/ul&gt;&#xA;&lt;/section&gt;</description>
+			</item>
+			<item>
+				<title>Meet GYC West</title>
+				<link>https://gycwest.com/about/</link>
+				<pubDate>Fri, 18 Apr 2025 00:00:00 +0000</pubDate>
+				<guid>https://gycwest.com/about/</guid>
+				<description>&lt;style type=&#34;text/css&#34;&gt;&#xA;&#x9;#inspiration_box {&#xA;&#x9;&#x9;background-image: url(&#34;/img/texture-2136831.jpg&#34;);&#xA;&#x9;&#x9;background-position: center;&#xA;&#x9;&#x9;background-size: cover;&#xA;&#x9;&#x9;background-repeat: no-repeat;&#xA;&#x9;}&#xA;&lt;/style&gt;&#xA;&lt;section&gt;&#xA;&#x9;&lt;h1&gt;Mission Statement&lt;/h1&gt;&#xA;&#x9;&lt;p&gt;GYC West exists to motivate and empower Seventh-day Adventist youth and young adults to fulfill their role in God’s plan for these last days. Through training in evangelism, leadership, and discipleship, we provide tools for a life of impactful service. Our retreats rejuvenate mind, body, and spirit, encouraging deeper connections with God and His creation.&lt;/p&gt;&#xA;&#x9;&lt;h1&gt;Purpose&lt;/h1&gt;&#xA;&#x9;&lt;p&gt;GYC West seeks to provide an annual conference featuring high quality messages for young people living in the western portion of our country. We believe in the power of convocation and that when two or more are gathered together in the name of Jesus, He is there in the midst of us. If you are planning on being in the area, we invite you to come. We also invite you to use this conference as a means of personal evangelism for friends of yours that may be struggling in their faith. We know the Lord will bless as we seek the unity that Christ wants for His church as exemplified in the Gospel of John chapter 17. We hope to see you there!&lt;/p&gt;&#xA;&lt;/section&gt;</description>
+			</item>
+			<item>
+				<title>Volunteering</title>
+				<link>https://gycwest.com/registration/volunteer/</link>
+				<pubDate>Sun, 09 Jun 2019 00:00:00 +0000</pubDate>
+				<guid>https://gycwest.com/registration/volunteer/</guid>
+				<description>&lt;style type=&#34;text/css&#34;&gt;&#xA;&#x9;body &gt; section:first-of-type::before {&#xA;&#x9;&#x9;background-image: none;&#xA;&#x9;}&#xA;&#xA;&#x9;iframe {&#xA;&#x9;&#x9;width: 100%;&#xA;&#x9;&#x9;height: 800px;&#xA;&#x9;}&#xA;&lt;/style&gt;&#xA;&lt;section&gt;&#xA;&#x9;&lt;!--&#xA;&#x9;&lt;div&gt;&#xA;&#x9;&#x9;&lt;p&gt;&lt;/p&gt;&#xA;&#x9;&lt;/div&gt;&#xA;&#x9;--&gt;&#xA;&#x9;&lt;div style=&#34;clear: both; position: relative;&#34;&gt;&#xA;&#x9;&#x9;&lt;iframe src=&#34;https://docs.google.com/forms/d/e/1FAIpQLScbcOEW5BHqkCumcWaIRrJGP8gE37VD_uxaJbFLzH9zsfsWQg/viewform?embedded=true&#34; frameborder=&#34;0&#34; marginheight=&#34;0&#34; marginwidth=&#34;0&#34; scrolling=&#34;yes&#34;&gt;Loading...&lt;/iframe&gt;&#xA;&#x9;&lt;/div&gt;&#xA;&lt;/section&gt;</description>
+			</item>
+			<item>
+				<title>Registration Complete</title>
+				<link>https://gycwest.com/registration/complete/</link>
+				<pubDate>Sun, 07 May 2017 00:00:00 +0000</pubDate>
+				<guid>https://gycwest.com/registration/complete/</guid>
+				<description>&lt;style type=&#34;text/css&#34;&gt;&#xA;&#x9;body &gt; section:first-of-type::before {&#xA;&#x9;&#x9;background-image: none;&#xA;&#x9;}&#xA;&lt;/style&gt;&#xA;&lt;section&gt;&#xA;&#x9;&lt;h1&gt;Thank you for registering!&lt;/h1&gt;&#xA;&lt;/section&gt;</description>
+			</item>
+			<item>
+				<title>Donating</title>
+				<link>https://gycwest.com/donate/</link>
+				<pubDate>Fri, 31 Mar 2017 00:00:00 +0000</pubDate>
+				<guid>https://gycwest.com/donate/</guid>
+				<description>&lt;style type=&#34;text/css&#34;&gt;&#xA;&#x9;#inspiration_box {&#xA;&#x9;&#x9;background-image: url(&#34;/img/texture-2136831.jpg&#34;);&#xA;&#x9;&#x9;background-position: center;&#xA;&#x9;&#x9;background-size: cover;&#xA;&#x9;&#x9;background-repeat: no-repeat;&#xA;&#x9;}&#xA;&lt;/style&gt;&#xA;&lt;section&gt;&#xA;&#x9;&lt;h1&gt;An Explanation&lt;/h1&gt;&#xA;&#x9;&lt;p&gt;GYC West seeks to provide an annual conference featuring high quality messages for young people living in the western portion of our country. We believe in the power of convocation and that when two or more are gathered together in the name of Jesus, He is there in the midst of us. We know the Lord will bless as we seek the unity that Christ wants for His church as exemplified in the Gospel of John chapter 17.&lt;/p&gt;&#xA;&#x9;&lt;p&gt;All of us in the GYC West team are volunteers.  Yet any such venture has costs - both for the event and ongoing. The past few years have been very hard times, and we were very close to closing our doors. Yet by God&#39;s grace we were able to continue without interruption. One result of that struggle is that we realized, with God&#39;s help and much prayer, that we needed to open the doors and put out a place to receive donations - much like Jehoiada the priest under king Jehoash in 2 Kings 12:9. This page is that place.&lt;/p&gt;&#xA;&lt;/section&gt;</description>
+			</item>
+			<item>
+				<title>Meet GYC West</title>
+				<link>https://gycwest.com/2016/idcrisis/</link>
+				<pubDate>Thu, 31 Mar 2016 00:00:00 +0000</pubDate>
+				<guid>https://gycwest.com/2016/idcrisis/</guid>
+				<description>&lt;style type=&#34;text/css&#34;&gt;&#xA;&#x9;.written_by {&#xA;&#x9;&#x9;text-align: right;&#xA;&#x9;&#x9;font-style: italic;&#xA;&#x9;}&#xA;&lt;/style&gt;&#xA;&lt;section&gt;&#xA;&#x9;&lt;h1&gt;The Modern Day Identity Crisis&lt;/h1&gt;&#xA;&#x9;&lt;p&gt;Who are we? Where do we come from? What does it mean to be a Seventh-day Adventist? These are questions that too many times go unanswered. Many of us young people are leaving the church because we don’t understand at its core what it means to be a Seventh-day Adventist. We want to be part of something that is more than just a list of beliefs. We are looking for something deeper. We know our twenty eight fundamental beliefs, but we don’t really know who we are, where we come from, and what our purpose is; we don’t seem to understand our identity.&lt;/p&gt;&#xA;&#x9;&lt;p&gt;It is Satan who is seeking to keep us from seeing our true identity. He is attacking Seventh-day Adventist young people with every deception he has because he is afraid of an army of young people that understand their identity and purpose. He has reason to fear. After Peter, inspired by the Holy Spirit, proclaimed Jesus as the Christ, Jesus said “on this rock I will build my church, and the gates of Hades shall not prevail against it.” Matt. 16:18. Jesus is the rock and foundation of the church and it is upon Him that the church must be founded. When the church is truly centered on the Rock our redeemer it will be empowered to fulfill its purpose and even the gates of Hades will not be able to stop it. Satan knows that if we understand who we are, where we came from, and what our purpose is that young people will engage in the church and push forward the work and we will finally be able to complete our mission.&lt;/p&gt;&#xA;&#x9;&lt;p&gt;In a world of conformity and ecumenicalism we are called not to conform, but to be a unique people. Peter says it this way in 1 Peter 2:9 “But ye are a chosen generation, a royal priesthood, an holy nation, a peculiar people; that ye should shew forth the praises of him who hath called you out of darkness into his marvellous light.” We are to be Gods peculiar, special, unique people. We are not to strive to be just like everyone else, but we are to strive to be exactly what God has called us to be. Romans 12:2 says “And do not be conformed to this world, but be transformed by the renewing of your mind, that you may prove what is that good and acceptable and perfect will of God.” If we are to be God’s unique people we must have a clear understanding of what makes us unique. If we are to be God’s chosen people we must know for what purpose we have been chosen. If we are to prove who God really is, what is the good and acceptable and perfect will of God, we must be restored into a deep and abiding relationship with God.&lt;/p&gt;&#xA;&#x9;&lt;p&gt;It is the desire of GYC West that as we study our identity and the identity of Seventh-day Adventism together we will learn: Who we are as Seventh-day Adventists and what our purpose is, how we can fight against the temptations and addictions that degrade us and rob us of our true identity, and where we can find restoration in Christ and the healing communion with Him. May God give us each grace and wisdom as we seek to come closer to Him and equip ourselves to fulfill our mission.&lt;/p&gt;&#xA;&#x9;&lt;p class=&#34;written_by&#34;&gt;— Joshua Larson, 2016&lt;/p&gt;&#xA;&lt;/section&gt;</description>
+			</item>
+	</channel>
 </rss>
